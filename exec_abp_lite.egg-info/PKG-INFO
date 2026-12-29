@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: exec-abp-lite
+Version: 0.1.0
+Summary: Minimal Dual-Shield Executive ABP built with Google ADK-Python.
+Requires-Python: >=3.11
+Requires-Dist: google-adk>=2.0.0
+Requires-Dist: pydantic>=2.9.0
+Requires-Dist: aiosqlite>=0.20.0
+Requires-Dist: opentelemetry-sdk>=1.27.0
+Requires-Dist: google-cloud-secret-manager>=2.21.0
+Requires-Dist: google-cloud-dlp>=3.25.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.3.0; extra == "dev"
